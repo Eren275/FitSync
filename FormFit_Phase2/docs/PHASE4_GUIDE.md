@@ -105,8 +105,13 @@ The single steps are:
    ```
    venv\Scripts\python.exe analyze_anova.py
    venv\Scripts\python.exe tools\gaze_heatmap.py
+   venv\Scripts\python.exe docs\build_phase4_report.py
+   venv\Scripts\python.exe docs\build_paper.py
    ```
-   The results and charts appear in `docs/results/`.
+   The results and charts appear in `docs/results/`, and the Word report is written again with the real numbers.
+   The research paper is rewritten from "planned study" to a version with result tables. These scripts overwrite the Word files, so run them **before** you
+   edit the files by hand. The slides are not updated by a script: add your results to
+   `FITSYNC_Presentation.pptx` yourself.
 
 ## Privacy
 
