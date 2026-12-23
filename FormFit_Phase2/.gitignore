@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+data/history.json
+screenshots/live_*.png
+.vscode/
+.idea/
+
+# personal data from Phase IV (never share)
+data/faces.json
+data/gaze/
+data/gaze_calibration.json
+data/experiment/*.mp4
+data/experiment/*_events.csv
+data/experiment/*_result.csv
+data/my_dumbbells.json

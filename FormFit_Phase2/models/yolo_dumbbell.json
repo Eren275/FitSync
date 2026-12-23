@@ -1,0 +1,17 @@
+{
+ "names": [
+  "dumbbell",
+  "bottle"
+ ],
+ "training": "YOLOv8s (Ultralytics, COCO weights) fine-tuned for 50 epochs at 640 px. Dumbbell photos: ImageNet class 'dumbbell' (research use), boxes drawn automatically by Grounding DINO. Bottles and photos of people without weights: Open Images V7 validation.",
+ "test": "Open Images V7, boxes drawn by people, not used for training. IoU 0.5, threshold 0.30.",
+ "results": {
+  "dumbbell_precision": 0.75,
+  "dumbbell_recall_all_boxes": 0.33,
+  "dumbbell_recall_boxes_over_1_percent_of_picture": "94/192",
+  "photos_with_dumbbell_detected": "72/88",
+  "false_alarm_photos_with_people": "11/300",
+  "previous_model_photos_detected_at_0.15": "0/88"
+ },
+ "report": "The usual COCO models have no dumbbell class, and the general model YOLO-World found a dumbbell in 0 of 88 test photos, because it called dumbbells kettlebells or bottles. We therefore fine-tuned YOLOv8s on dumbbell photos whose boxes were drawn automatically by a larger model. On Open Images photos with boxes drawn by people, which were not used for training, the new model found a dumbbell in **72 of 88 photos**, with a precision of 0.75. It raised a false alarm in 11 of 300 photos of people without a dumbbell. Many test photos show full racks with tiny or overlapping weights, so it found only 33 % of all single boxes (49 % of those covering at least 1 % of the picture). It runs on the CPU in about 70 ms per picture."
+}

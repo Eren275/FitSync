@@ -1,0 +1,18 @@
+# Python 3.9 - 3.12. mediapipe 0.10.21 keeps the mp.solutions API used in Lab 5
+# (0.10.14 is no longer on the package index; this version was tested with all tests passing)
+mediapipe==0.10.21
+opencv-python>=4.8
+dollarpy==0.1.1
+pygame>=2.5
+arabic-reshaper>=3.0      # Arabic text in the GUI (optional)
+python-bidi>=0.4          # Arabic text in the GUI (optional)
+pyttsx3>=2.90             # spoken cues (optional)
+bleak>=0.21               # Bluetooth LE scanning, installs easily on Windows
+# pybluez                 # classic discovery as in the lab; on Windows install with:
+#                         # pip install git+https://github.com/pybluez/pybluez.git
+# Phase IV
+onnxruntime>=1.18         # YOLO
+rapidocr-onnxruntime>=1.4 # reads the weight on a dumbbell
+scipy>=1.11               # ANOVA
+matplotlib>=3.8           # charts of the results
+python-docx>=1.1          # report
